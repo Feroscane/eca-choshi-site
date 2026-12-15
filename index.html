@@ -1,55 +1,251 @@
-<p>ECA - East Coast Academy Teachers</p>
-<header>
-<div>ECA</div>
-<p>East Coast Academy - English School</p>
-</header>
-<section>
-<div><img src="/images/classroom-hero.png" alt="East Coast Academy classroom interior with a reception desk, decorations, and study tables" /></div>
-<h1>East Coast Academy</h1>
-</section>
-<section>
-<h2>Experienced English Teachers</h2>
-<div><img src="/images/teacher-illustration.png" alt="Illustration of a friendly English teacher waving" />
-<div>
-<p>Our native English speaking teachers (for speaking, listening, reading) and our grammar study teachers have over 20 years of experience.</p>
-<p>私たちのネイティブイングリッシュスピーカーの外国人講師と英文法クラスの日本人教師は20年以上のスピーキング、リスニング、リーディング、英文法、各検定試験の対策クラスにおいての講師経験があります。</p>
-</div>
-</div>
-</section>
-<section>
-<div>
-<h2>Eiken certification</h2>
-<p>We are a Eiken registered test center and provide extensive Eiken study courses for written and speaking tests</p>
-<p>私たちは実用英語技能検定（英検）の登録準会場であり、定期的に検定試験を行っています。<br />また、筆記／リスニング及び二次試験（3級以上のスピーキングテスト）のための学習導道を行っています。</p>
-</div>
-<div><img src="/images/student-illustration.png" alt="Illustration of a student studying at a laptop" />
-<div>
-<h2>For anybody who wants to learn and practice!</h2>
-<p>We create customized English conversation courses for people of all ages and skill levels. Classes are for people of similar levels for up to 4-5 students.</p>
-<p>私たちは各年齢と英語力の方々が効率よく学べる学習メニューを作成しています。各クラスは、最大4〜5人で構成されています。</p>
-</div>
-</div>
-<div>
-<h2>More than just English!</h2>
-<p>While our main focus is English, we also have specialised tutors and courses for Mathematics, Social Studies, Science, and Japanese Subjects.</p>
-<p>私たちの主な指導教科は英語ですが、数学、社会科、科学、および日本語科目のための専門担当講師による塾コースもあります。</p>
-</div>
-<div>
-<h2>Comfortable environment For Learning and study</h2>
-<p>When you want to do your homework or wish to study by yourself, you can ask the teachers for when you can Self-study. We understand that sometimes studying at home is difficult.</p>
-<p>自習室を用意しておりますので、宿題をしたい時、自学をしたい時にお使い下さい。<br />利用状況を確認の上、ご利用下さい。</p>
-</div>
-</section>
-<section><a href="tel:0479-26-4727">Call Now -今すぐお電話</a>
-<h2>ＥａｓｔＣｏａｓｔＡｃａｄｅｍｙ 英会話教室 0479-26-4727</h2>
-<a href="https://www.google.com/maps/search/?api=1&amp;query=East+Coast+Academy+%E8%8B%B1%E4%BC%9A%E8%A9%B1%E6%95%99%E5%AE%A4+%E9%8A%9A%E5%AD%90" target="_blank" rel="noopener noreferrer">Map Location - 地図の場所</a>
-<div>
-<p>Current hours of operation:</p>
-<p>Mon-Fri 3pm~10pm</p>
-<p>Sat/Sun 1pm~10pm</p>
-</div>
-<div>START TODAY!</div>
-</section>
-<footer>
-<p>Copyright ECA - East Coast Acadamy. All rights reserved</p>
-</footer>
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ECA - East Coast Academy Teachers</title>
+  <meta name="description" content="East Coast Academy (ECA) in Choshi offers English conversation, grammar, Eiken certification courses, and tutoring with experienced teachers." />
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --text: #1e293b;
+      --muted: #475569;
+      --primary: #1d4ed8;
+      --primary-hover: #1e40af;
+      --accent: #0f766e;
+      --border: #e2e8f0;
+      --radius: 12px;
+      --max-width: 960px;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif;
+      line-height: 1.65;
+      color: var(--text);
+      background-color: var(--bg);
+    }
+
+    img {
+      display: block;
+      max-width: 100%;
+      height: auto;
+      border-radius: 8px;
+    }
+
+    /* Top utility bar */
+    body > p:first-of-type {
+      margin: 0;
+      padding: 0.5rem 1.25rem;
+      font-size: 0.85rem;
+      color: var(--muted);
+      background-color: #eef2f6;
+      border-bottom: 1px solid var(--border);
+    }
+
+    /* Header */
+    header {
+      background-color: var(--surface);
+      border-bottom: 1px solid var(--border);
+      padding: 1rem 1.25rem;
+    }
+
+    header > div {
+      max-width: var(--max-width);
+      margin: 0 auto;
+      font-size: 1.5rem;
+      font-weight: 800;
+      letter-spacing: 0.04em;
+      color: var(--primary);
+    }
+
+    header > p {
+      max-width: var(--max-width);
+      margin: 0.15rem auto 0;
+      font-size: 0.95rem;
+      color: var(--muted);
+    }
+
+    /* Main sections */
+    section {
+      max-width: var(--max-width);
+      margin: 1.5rem auto;
+      padding: 1.5rem;
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+    }
+
+    h1 {
+      margin: 1rem 0 0;
+      font-size: clamp(1.6rem, 4vw, 2.25rem);
+      line-height: 1.25;
+      color: var(--text);
+    }
+
+    h2 {
+      margin: 0 0 0.6rem;
+      font-size: clamp(1.2rem, 2.5vw, 1.5rem);
+      line-height: 1.35;
+      color: var(--text);
+    }
+
+    p {
+      margin: 0 0 0.85rem;
+    }
+
+    p:last-child {
+      margin-bottom: 0;
+    }
+
+    /* Split layout for image + text blocks */
+    section > div:has(img) {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1.25rem;
+      align-items: center;
+    }
+
+    @media (min-width: 700px) {
+      section > div:has(img) {
+        grid-template-columns: 280px 1fr;
+        gap: 1.75rem;
+      }
+    }
+
+    /* Spacing between grouped sub-blocks inside sections */
+    section > div + div {
+      margin-top: 1.5rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid var(--border);
+    }
+
+    /* Contact & CTA section */
+    section:last-of-type {
+      text-align: center;
+    }
+
+    section:last-of-type a {
+      display: inline-block;
+      margin: 0.35rem 0.5rem;
+      padding: 0.65rem 1.15rem;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.95rem;
+      transition: background-color 0.2s ease;
+    }
+
+    section:last-of-type a[href^="tel:"] {
+      background-color: var(--primary);
+      color: #ffffff;
+    }
+
+    section:last-of-type a[href^="tel:"]:hover {
+      background-color: var(--primary-hover);
+    }
+
+    section:last-of-type a[href^="https://"] {
+      background-color: #f1f5f9;
+      color: var(--text);
+      border: 1px solid var(--border);
+    }
+
+    section:last-of-type a[href^="https://"]:hover {
+      background-color: #e2e8f0;
+    }
+
+    section:last-of-type > div:nth-last-of-type(2) {
+      border-top: none;
+      margin-top: 1rem;
+      padding-top: 0;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    section:last-of-type > div:last-of-type {
+      display: inline-block;
+      margin-top: 1rem;
+      padding: 0.6rem 1.5rem;
+      border-top: none;
+      background-color: var(--accent);
+      color: #ffffff;
+      font-weight: 700;
+      border-radius: 999px;
+      letter-spacing: 0.03em;
+    }
+
+    /* Footer */
+    footer {
+      max-width: var(--max-width);
+      margin: 2rem auto 2.5rem;
+      padding: 0 1.25rem;
+      text-align: center;
+      font-size: 0.875rem;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <p>ECA - East Coast Academy Teachers</p>
+  <header>
+    <div>ECA</div>
+    <p>East Coast Academy - English School</p>
+  </header>
+  <section>
+    <div><img src="/images/classroom-hero.png" alt="East Coast Academy classroom interior with a reception desk, decorations, and study tables" /></div>
+    <h1>East Coast Academy</h1>
+  </section>
+  <section>
+    <h2>Experienced English Teachers</h2>
+    <div><img src="/images/teacher-illustration.png" alt="Illustration of a friendly English teacher waving" />
+      <div>
+        <p>Our native English speaking teachers (for speaking, listening, reading) and our grammar study teachers have over 20 years of experience.</p>
+        <p>私たちのネイティブイングリッシュスピーカーの外国人講師と英文法クラスの日本人教師は20年以上のスピーキング、リスニング、リーディング、英文法、各検定試験の対策クラスにおいての講師経験があります。</p>
+      </div>
+    </div>
+  </section>
+  <section>
+    <div>
+      <h2>Eiken certification</h2>
+      <p>We are a Eiken registered test center and provide extensive Eiken study courses for written and speaking tests</p>
+      <p>私たちは実用英語技能検定（英検）の登録準会場であり、定期的に検定試験を行っています。<br />また、筆記／リスニング及び二次試験（3級以上のスピーキングテスト）のための学習導道を行っています。</p>
+    </div>
+    <div><img src="/images/student-illustration.png" alt="Illustration of a student studying at a laptop" />
+      <div>
+        <h2>For anybody who wants to learn and practice!</h2>
+        <p>We create customized English conversation courses for people of all ages and skill levels. Classes are for people of similar levels for up to 4-5 students.</p>
+        <p>私たちは各年齢と英語力の方々が効率よく学べる学習メニューを作成しています。各クラスは、最大4〜5人で構成されています。</p>
+      </div>
+    </div>
+    <div>
+      <h2>More than just English!</h2>
+      <p>While our main focus is English, we also have specialised tutors and courses for Mathematics, Social Studies, Science, and Japanese Subjects.</p>
+      <p>私たちの主な指導教科は英語ですが、数学、社会科、科学、および日本語科目のための専門担当講師による塾コースもあります。</p>
+    </div>
+    <div>
+      <h2>Comfortable environment For Learning and study</h2>
+      <p>When you want to do your homework or wish to study by yourself, you can ask the teachers for when you can Self-study. We understand that sometimes studying at home is difficult.</p>
+      <p>自習室を用意しておりますので、宿題をしたい時、自学をしたい時にお使い下さい。<br />利用状況を確認の上、ご利用下さい。</p>
+    </div>
+  </section>
+  <section><a href="tel:0479-26-4727">Call Now -今すぐお電話</a>
+    <h2>ＥａｓｔＣｏａｓｔＡｃａｄｅｍｙ 英会話教室 0479-26-4727</h2>
+    <a href="https://www.google.com/maps/search/?api=1&amp;query=East+Coast+Academy+%E8%8B%B1%E4%BC%9A%E8%A9%B1%E6%95%99%E5%AE%A4+%E9%8A%9A%E5%AD%90" target="_blank" rel="noopener noreferrer">Map Location - 地図の場所</a>
+    <div>
+      <p>Current hours of operation:</p>
+      <p>Mon-Fri 3pm~10pm</p>
+      <p>Sat/Sun 1pm~10pm</p>
+    </div>
+    <div>START TODAY!</div>
+  </section>
+  <footer>
+    <p>Copyright ECA - East Coast Academy. All rights reserved</p>
+  </footer>
+</body>
+</html>
